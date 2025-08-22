@@ -1,0 +1,31 @@
+# مجلد node_modules (المكتبات اللي بتتسطب بـ npm install)
+node_modules/
+
+# ملفات البيئة (فيها باسوردات و API Keys)
+# .env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs
+*.log
+
+# المخرجات المؤقتة
+dist/
+build/
+tmp/
+.cache/
+
+# تغطية الاختبارات
+coverage/
+
+# ملفات النظام
+.DS_Store
+Thumbs.db
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.swp
